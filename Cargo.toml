@@ -1,0 +1,19 @@
+[package]
+name = "barcode"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of milon/barcode — DNS1D/DNS2D style SVG, HTML, and PNG barcode generation"
+license = "MIT"
+authors = ["Nuruzzaman Milon <contact@milon.im>"]
+repository = "https://github.com/milon/barcode-rs"
+keywords = ["barcode", "qrcode", "ean", "code128", "svg"]
+categories = ["encoding", "graphics"]
+readme = "README.md"
+
+[dependencies]
+barcoders = "2.0"
+qrcode = "0.14"
+datamatrix = "0.3"
+image = { version = "0.25", default-features = false, features = ["png"] }
+base64 = "0.22"
+thiserror = "2"
